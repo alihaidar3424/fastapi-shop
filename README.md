@@ -40,13 +40,13 @@ enhancing your venture with a feature-rich online shopping experience.
 1. **Clone the repository:**
 
     ```shell
-    git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
+    git clone https://github.com/your-username/fastapi-shop.git
     ```
 
 2. **Navigate to the project directory:**
 
     ```shell
-    cd YOUR_REPO
+    cd fastapi-shop
     ```
 
 3. **Create and activate a virtual environment (recommended):**
