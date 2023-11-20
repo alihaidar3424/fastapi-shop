@@ -40,7 +40,7 @@ enhancing your venture with a feature-rich online shopping experience.
 1. **Clone the repository:**
 
     ```shell
-    git clone https://github.com/your-username/fastapi-shop.git
+    git clone https://github.com/alihaidar3424/fastapi-shop.git
     ```
 
 2. **Navigate to the project directory:**
